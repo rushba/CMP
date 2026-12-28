@@ -1,0 +1,8 @@
+format = 1
+name = "task-3b7690b6cdaedfdc54a97edd52ea2c8a"
+author = "anonymous"
+created = "2026-12-28T19:02:01Z"
+base = "7fe472f6ba05df989eecbfbd98654be3ede08ebe"
+status = "open"
+head = "f50702776aa5f5b3084f594a6dd38e9f12688da1"
+ready_head = "f50702776aa5f5b3084f594a6dd38e9f12688da1"
